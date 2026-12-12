@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantumshield-analyzer"
+version = "0.5.0"
+description = "Offline cryptographic inventory and migration triage"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+quantumshield = "quantumshield.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quantumshield*"]
+
+[tool.setuptools.package-data]
+"quantumshield.knowledge" = ["algorithms.json"]
